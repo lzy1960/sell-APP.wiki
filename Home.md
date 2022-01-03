@@ -1,3 +1,4 @@
+```json
 {
     "$schema": "https://aka.ms/terminal-profiles-schema",
     "actions": 
@@ -348,3 +349,4 @@
     "tabWidthMode": "equal",
     "theme": "system"
 }
+```
